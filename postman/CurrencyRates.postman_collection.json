@@ -1,0 +1,83 @@
+{
+  "info": {
+    "_postman_id": "1ba04987-9fa7-44a8-bc07-6f87858d4c83",
+    "name": "CurrencyRates",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "21411263"
+  },
+  "item": [
+    {
+      "name": "Get Currencies",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/currencies",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "currencies"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get Exchange Rates",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/exchange-rates",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "exchange-rates"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get Filtered Exchange Rates",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/exchange-rates?currency_id=1&days=7",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "exchange-rates"
+          ],
+          "query": [
+            {
+              "key": "currency_id",
+              "value": "1"
+            },
+            {
+              "key": "days",
+              "value": "7"
+            }
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
